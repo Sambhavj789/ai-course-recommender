@@ -1,0 +1,63 @@
+{
+  "status": "success",
+  "query_summary": {
+    "domain": "Web Development",
+    "goal": "Job",
+    "experience_level": "Beginner",
+    "course_type": "Free",
+    "career_target": "Full Stack Developer"
+  },
+  "recommendations": [
+    {
+      "title": "Full-Stack Web Development with React and Node.js",
+      "platform": "Coursera",
+      "instructor": "Hong Kong University of Science and Technology",
+      "duration": "6 weeks",
+      "level": "Beginner",
+      "language": "English",
+      "price": "Free (with paid certificate)",
+      "rating": 4.7,
+      "enrollments": "250k+",
+      "link": "https://www.coursera.org/specializations/full-stack-react",
+      "highlights": [
+        "Hands-on projects with Node and React",
+        "Industry-recognized certificate",
+        "Taught by top university"
+      ]
+    },
+    {
+      "title": "The Complete Web Development Bootcamp 2025",
+      "platform": "Udemy",
+      "instructor": "Dr. Angela Yu",
+      "duration": "55 hours",
+      "level": "Beginner",
+      "language": "English",
+      "price": "₹449",
+      "rating": 4.8,
+      "enrollments": "900k+",
+      "link": "https://www.udemy.com/course/the-complete-web-development-bootcamp/",
+      "highlights": [
+        "Covers HTML, CSS, JS, Node, MongoDB",
+        "Real-world projects",
+        "Best for job preparation"
+      ]
+    },
+    {
+      "title": "JavaScript for Everyone - FreeCodeCamp",
+      "platform": "freeCodeCamp",
+      "instructor": "freeCodeCamp.org",
+      "duration": "30 hours",
+      "level": "Beginner",
+      "language": "English",
+      "price": "Free",
+      "rating": 4.6,
+      "enrollments": "1M+",
+      "link": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
+      "highlights": [
+        "Totally free and open source",
+        "Hands-on coding practice",
+        "Covers core JavaScript fundamentals"
+      ]
+    }
+  ]
+}
